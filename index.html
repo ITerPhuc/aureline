@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Auréline Boutique</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #faf6f2;
+  color: #4b3b2b;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: white;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #a67c52;
+}
+
+.menu a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #4b3b2b;
+  font-size: 15px;
+}
+
+.menu a:hover {
+  color: #a67c52;
+}
+
+/* HERO */
+.hero {
+  height: 400px;
+  background: linear-gradient(to right, #f5e6dc, #fff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero p {
+  color: #777;
+}
+
+/* SECTION */
+.section {
+  padding: 60px;
+  text-align: center;
+}
+
+.title {
+  font-size: 26px;
+  margin-bottom: 30px;
+}
+
+/* PRODUCTS */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+}
+
+.card p {
+  color: #a67c52;
+  margin-bottom: 10px;
+}
+
+.btn {
+  background: #d6c1b1;
+  border: none;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #c2a997;
+}
+
+/* FOOTER */
+.footer {
+  background: white;
+  padding: 40px;
+  text-align: center;
+  margin-top: 50px;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="logo">Auréline</div>
+  <div class="menu">
+    <a href="#">Trang chủ</a>
+    <a href="#">Sản phẩm</a>
+    <a href="#">Liên hệ</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <h1> Auréline Boutique </h1>
+    <p>Thanh lịch – tối giản – tinh tế mỗi ngày</p>
+  </div>
+</div>
+
+<!-- INTRO -->
+<div class="section">
+  <div class="title">Auréline là gì?</div>
+  <p>
+    Auréline mang đến phong cách thời trang tối giản, thanh lịch cho nàng công sở hiện đại.
+    Dễ mặc, dễ phối, phù hợp mọi hoàn cảnh.
+  </p>
+</div>
+
+<!-- PRODUCTS -->
+<div class="section">
+  <div class="title">Sản phẩm nổi bật</div>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="somi kieu.jpg" alt="Áo sơ mi" />
+      <h3>Áo sơ mi</h3>
+      <p>349.000đ</p>
+      <button class="btn">Mua ngay</button>
+    </div>
+
+    <div class="card">
+      <img src="chanvayngan.jpg" alt="Chân váy" />
+      <h3>Chân váy</h3>
+      <p>449.000đ</p>
+      <button class="btn">Mua ngay</button>
+    </div>
+
+    <div class="card">
+      <img src="quantay.jpg" alt="Quần tây" />
+      <h3>Quần tây</h3>
+      <p>399.000đ</p>
+      <button class="btn">Mua ngay</button>
+    </div>
+
+    <div class="card">
+      <img src="set.jpg" alt="Set công sở" />
+      <h3>Set công sở</h3>
+      <p>699.000đ</p>
+      <button class="btn">Mua ngay</button>
+    </div>
+
+    <div class="card">
+      <img src="aobasic.jpg" alt="Áo basic" />
+      <h3>Áo basic</h3>
+      <p>299.000đ</p>
+      <button class="btn">Mua ngay</button>
+    </div>
+
+    <div class="card">
+      <img src="chanvaydai.jpg" alt="Chân váy dài" />
+      <h3>Chân váy dài</h3>
+      <p>459.000đ</p>
+      <button class="btn">Mua ngay</button>
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <p><b>Auréline Boutique</b></p>
+  <p>📍207 Lý Tự Trọng, Phường Bến Thành, Quận 1, TP. Hồ Chí Minh</p>
+  <p>📞 0347 909 973 – 0569 946 164</p>
+  <p>📩 Facebook: Auréline Boutique</p>
+</div>
+
+</body>
+</html>
